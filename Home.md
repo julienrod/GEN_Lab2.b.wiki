@@ -1,5 +1,6 @@
 Welcome to the GEN_Lab2.b wiki!
 #1
-![](C:\GENUML00.PNG)
+![](https://user-images.githubusercontent.com/47737155/54826533-49f10c80-4cb0-11e9-8705-931cd8e3c876.PNG
+)
 #2
 No changement in the UML.
