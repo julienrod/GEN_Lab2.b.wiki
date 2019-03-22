@@ -6,3 +6,6 @@ Welcome to the GEN_Lab2.b wiki!
 
 #2
 No changement in the UML.
+
+#3
+![](https://user-images.githubusercontent.com/47737155/54828358-4c556580-4cb4-11e9-8d19-52458f9bc7a0.PNG)
