@@ -70,3 +70,10 @@ No change in the UML
 ![](https://user-images.githubusercontent.com/47737155/54867651-f996af00-4d82-11e9-943c-8f880f2046f4.PNG)
 ![](https://user-images.githubusercontent.com/47737155/54867679-48dcdf80-4d83-11e9-9d73-4c597e546ab1.PNG)
 ![](https://user-images.githubusercontent.com/47737155/54867701-8b062100-4d83-11e9-96f9-0131abd92fb6.PNG)
+
+#14 Mixed Currencies
+
+![](https://user-images.githubusercontent.com/47737155/55140325-18f15b80-5138-11e9-8e62-669611adab35.PNG)
+![](https://user-images.githubusercontent.com/47737155/55141130-fb24f600-5139-11e9-984c-9e53ec29f779.PNG)
+![](https://user-images.githubusercontent.com/47737155/55141586-0298cf00-513b-11e9-8b7d-2787d16185ba.PNG)
+![](https://user-images.githubusercontent.com/47737155/55141684-44c21080-513b-11e9-9ffa-f4efa86163de.PNG)
